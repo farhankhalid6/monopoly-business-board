@@ -1,4 +1,4 @@
-﻿import type { PropertyColor, Tile, TokenDefinition } from "./types";
+import type { PropertyColor, Tile, TokenDefinition } from "./types";
 
 export type BoardId = "classic" | "india-business" | "international" | "countries" | "indian-states";
 

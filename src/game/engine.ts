@@ -1,4 +1,4 @@
-﻿import { BOARD, PLAYER_COLORS, getTile, groupTiles, isOwnable, RAILROADS } from "./board";
+import { BOARD, PLAYER_COLORS, getTile, groupTiles, isOwnable, RAILROADS } from "./board";
 import { CHANCE_CARDS, COMMUNITY_CHEST_CARDS, getCard } from "./cards";
 import { makeSeed, randomInt, shuffle } from "./rng";
 import type {

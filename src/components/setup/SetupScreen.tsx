@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { AnimatePresence, motion } from "framer-motion";
 import { Dices, Globe, LogIn, Plus, Sparkles, Wifi, WifiOff } from "lucide-react";

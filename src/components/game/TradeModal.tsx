@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { ArrowLeftRight, ArrowRight, Check, CircleDollarSign, Gavel, HandCoins, Lock, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
