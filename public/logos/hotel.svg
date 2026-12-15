@@ -1,0 +1,13 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56' role='img' aria-label='hotel logo'>
+  <defs>
+    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#bfd1ff' stop-opacity='0.55'/>
+      <stop offset='100%' stop-color='#244a93' stop-opacity='1'/>
+    </linearGradient>
+  </defs>
+  <rect x='2' y='2' width='52' height='52' rx='16' fill='url(#g)'/>
+  <rect x='2' y='2' width='52' height='52' rx='16' fill='none' stroke='rgba(255,255,255,0.28)'/>
+  <path d='M18 20h20v18H18zM22 24h3v3h-3zm5 0h3v3h-3zm5 0h3v3h-3zM26 33h4v5h-4z' fill='none' stroke='#eff4ff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.9'/>
+  <circle cx='28' cy='28' r='11' fill='rgba(0,0,0,0.12)' stroke='rgba(255,255,255,0.22)'/>
+  <text x='28' y='33' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#eff4ff'>H</text>
+</svg>
