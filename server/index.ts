@@ -4,7 +4,7 @@ import { Server } from "socket.io";
 import { registerSocketHandlers } from "./rooms";
 
 const dev = process.env.NODE_ENV !== "production";
-const hostname = process.env.HOSTNAME || "0.0.0.0";
+const hostname = "0.0.0.0";
 const port = Number(process.env.PORT || 3000);
 
 async function main(): Promise<void> {
