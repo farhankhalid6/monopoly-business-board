@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Monopoly — Property Trading Game",
+  title: "Monopoly — Business Board Game",
   description:
-    "A complete Monopoly-inspired board game with local, AI and online multiplayer. Buy, trade, build and bankrupt your way to victory.",
+    "An online Monopoly-style board game with five boards: classic businesses, Indian companies, global brands, countries and Indian states. Buy, trade, build and bankrupt your way to victory.",
   applicationName: "Monopoly",
 };
 
