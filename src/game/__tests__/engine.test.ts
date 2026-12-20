@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { BOARD, PROPERTY_GROUPS, RAILROADS, UTILITIES } from "../board";
+import { BOARD, BOARD_PRESETS, isOwnable, PROPERTY_GROUPS, RAILROADS, UTILITIES, getTile } from "../board";
 import { applyRoll, createGame, reduce, GameError } from "../engine";
 import { canBuildHouse, netWorth } from "../selectors";
 import type { GameConfig, GameState } from "../types";
@@ -440,5 +440,26 @@ describe("net worth", () => {
     state.owners[1] = "p1";
     state.houses[1] = 2;
     expect(netWorth(state, "p1")).toBe(1500 + 60 + 100);
+  });
+});
+
+describe("board presets", () => {
+  it("every preset has 40 tiles and a logo on each ownable tile", () => {
+    for (const preset of BOARD_PRESETS) {
+      expect(preset.board).toHaveLength(40);
+      for (const tile of preset.board) {
+        if (isOwnable(tile)) expect(tile.logo, `${preset.id}:${tile.name}`).toBeTruthy();
+      }
+    }
+  });
+
+  it("keeps the selected boardId when a game is created", () => {
+    const state = createGame({
+      ...config(),
+      settings: { ...config().settings, boardId: "countries" },
+    });
+    expect(state.settings.boardId).toBe("countries");
+    expect(getTile(1, state.settings.boardId).name).toBe("Australia");
+    expect(getTile(39, state.settings.boardId).name).toBe("India");
   });
 });

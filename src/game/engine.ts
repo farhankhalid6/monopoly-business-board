@@ -270,6 +270,7 @@ export function createGame(config: GameConfig): GameState {
     settings: {
       startingCash,
       maxPlayers: Math.max(playerCount, config.settings.maxPlayers || 0),
+      boardId: config.settings.boardId ?? "classic",
       houseRules: {
         freeParkingPot: config.settings.houseRules.freeParkingPot,
         doubleGo: config.settings.houseRules.doubleGo,
